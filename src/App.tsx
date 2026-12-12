@@ -105,7 +105,7 @@ export default function App() {
 
   const chartData = Array.from({length: 6}, (_,i) => {
     const [year, m] = month.split("-").map(Number);
-    const d = new Date(year, m-1-i+5, 1);
+    const d = new Date(year, m-1-i, 1);
     const key = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}`;
     const items = transactions.filter(t => t.date.startsWith(key));
     return {
